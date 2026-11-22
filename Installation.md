@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- **PHP 8.1 or later** — older versions are not supported. The 4.x line technically declared `>= 8.0` but its transitive dependencies refused to install on PHP 8.0, so 8.1 is now the floor.
+- **PHP 8.2 or later** — older versions are not supported. The test matrix covers PHP 8.2, 8.3, 8.4 and 8.5.
 - **`ext-pdo`** — always required.
 - A PDO driver matching your target database — one of:
   - `ext-pdo_mysql` (MySQL / MariaDB)

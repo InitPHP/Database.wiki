@@ -1,6 +1,6 @@
 # InitPHP Database — Wiki
 
-Welcome to the official documentation for **`initphp/database`** — a Composer-friendly database facade for PHP 8.1+. It bundles a fluent **query builder**, a **DBAL** connection layer, an active-record-style **ORM** with soft deletes and timestamp columns, and a server-side **[DataTables.js](https://datatables.net/)** helper.
+Welcome to the official documentation for **`initphp/database`** — a Composer-friendly database facade for PHP 8.2+. It bundles a fluent **query builder**, a **DBAL** connection layer, an active-record-style **ORM** with soft deletes and timestamp columns, and a server-side **[DataTables.js](https://datatables.net/)** helper.
 
 ```bash
 composer require initphp/database
@@ -43,7 +43,7 @@ The package re-exports the [InitORM](https://github.com/InitORM) stack under the
 - **Building an ORM layer?** See [Models](Models) and [Entities](Entities).
 - **Wiring up DataTables.js?** Start with [DataTables Introduction](DataTables-Introduction).
 - **Need a specific pattern?** Browse the [Recipes](Recipes).
-- **Upgrading from 4.x?** Read the [Migration Guide](Migration-Guide).
+- **Upgrading from 3.x or 4.x?** Read the [Migration Guide](Migration-Guide).
 
 ## Feature matrix
 
@@ -67,7 +67,7 @@ The package re-exports the [InitORM](https://github.com/InitORM) stack under the
 ## Package metadata
 
 - **License**: MIT
-- **Minimum PHP**: 8.1 (tested on 8.1, 8.2, 8.3, 8.4)
+- **Minimum PHP**: 8.2 (tested on 8.2, 8.3, 8.4, 8.5)
 - **Runtime dependencies**: `ext-pdo`, `initorm/orm ^2.0`
 - **Suggested PDO drivers**: `ext-pdo_mysql`, `ext-pdo_pgsql`, `ext-pdo_sqlite`
 - **Packagist**: [`initphp/database`](https://packagist.org/packages/initphp/database)

@@ -42,6 +42,6 @@
 - [Reserved Keywords](Reserved-Keywords)
 
 **Migration & Help**
-- [Migration Guide (4.x → 5.0)](Migration-Guide)
+- [Migration Guide (3.x → 4.0 → 5.0)](Migration-Guide)
 - [FAQ](FAQ)
 - [Troubleshooting](Troubleshooting)

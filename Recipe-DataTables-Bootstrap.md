@@ -123,7 +123,7 @@ That's the entire server side. Three database round-trips (`recordsTotal`, `reco
                 { data: 'created_at', title: 'Joined' },
                 { data: 'actions',    title: '', orderable: false, searchable: false }
             ],
-            order: [[ 4, 'desc' ]] // newest first by default
+            order: [ [ 4, 'desc' ] ] // newest first by default
         });
     });
     </script>

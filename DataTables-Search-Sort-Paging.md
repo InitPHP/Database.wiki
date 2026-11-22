@@ -177,7 +177,7 @@ $dt = new Datatables(DB::getDatabase(), new RequestParser([
     'start'  => '10',
     'length' => '5',
     'search' => ['value' => 'example.com'],
-    'order'  => [['column' => 1, 'dir' => 'asc']],
+    'order'  => [ ['column' => 1, 'dir' => 'asc'] ],
 ]));
 
 $response = $dt

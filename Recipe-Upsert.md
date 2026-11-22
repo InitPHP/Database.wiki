@@ -49,6 +49,8 @@ It tries to insert. If a UNIQUE / PRIMARY KEY conflict happens, it `DELETE`s the
 | `ON DELETE` triggers fire | Anything cascading off `items` runs. |
 | Auto-increment ids change | The replaced row gets a fresh `id`. References to the old id break. |
 
+SQLite accepts the same syntax and also `INSERT OR REPLACE INTO` as a synonym.
+
 If either matters, use approach 2 or 3 instead.
 
 ## Approach 2 — MySQL 8: `INSERT ... ON DUPLICATE KEY UPDATE`

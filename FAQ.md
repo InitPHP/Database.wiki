@@ -20,7 +20,7 @@ So application code can refer to `\InitPHP\Database\Database` (matching the Comp
 
 ### Q. What PHP version is supported?
 
-PHP 8.1 and later. Tested on 8.1, 8.2, 8.3, 8.4. See [Installation](Installation).
+PHP 8.2 and later. Tested on 8.2, 8.3, 8.4, 8.5. See [Installation](Installation).
 
 ### Q. Which databases work?
 
@@ -30,7 +30,7 @@ Anything PDO supports. The package ships per-driver SQL dialects for MySQL, Post
 
 ### Q. Why does my second `DB::createImmutable()` throw?
 
-That is the new 5.0 behaviour — `createImmutable()` enforces "set exactly once". If you need to swap the shared connection (test fixtures, multi-tenant routing), use `DB::replaceImmutable()`. See [Migration Guide](Migration-Guide).
+That is the behaviour since 4.0 — `createImmutable()` enforces "set exactly once". If you need to swap the shared connection (test fixtures, multi-tenant routing), use `DB::replaceImmutable()`. See [Migration Guide](Migration-Guide).
 
 ### Q. Can I use the package without `DB::createImmutable()` at all?
 
